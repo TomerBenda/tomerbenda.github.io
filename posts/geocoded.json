@@ -135,8 +135,8 @@
     "query": "andaman, India"
   },
   "Polarsteps/India/148_delhi.md": {
-    "lat": 28.632803,
-    "lng": 77.219771,
+    "lat": 28.666453,
+    "lng": 77.216978,
     "query": "delhi, India"
   },
   "Polarsteps/Japan/153_fukuoka.md": {
@@ -979,26 +979,10 @@
     "lng": 107.965086,
     "query": "Vietnam"
   },
-  "Polarsteps/Vietnam/43_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
-  "Polarsteps/Vietnam/44_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
-  "Polarsteps/Vietnam/45_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
-  "Polarsteps/Vietnam/46_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
+  "Polarsteps/Vietnam/43_sapa.md": null,
+  "Polarsteps/Vietnam/44_sapa.md": null,
+  "Polarsteps/Vietnam/45_sapa.md": null,
+  "Polarsteps/Vietnam/46_sapa.md": null,
   "Polarsteps/Vietnam/47_hanoi.md": {
     "lat": 21.028333,
     "lng": 105.854041,
@@ -1025,14 +1009,14 @@
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/Da Nang 1.md": {
-    "lat": 16.068501,
-    "lng": 108.224024,
-    "query": "Da Nang, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/Da Nang 2.md": {
-    "lat": 16.068501,
-    "lng": 108.224024,
-    "query": "Da Nang, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/Ha Long Bay.md": {
     "lat": 20.908438,
