@@ -5,23 +5,23 @@
     "query": "tel aviv"
   },
   "Polarsteps/Hong Kong/149_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/150_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/151_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/152_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/India/126_india.md": {
@@ -70,19 +70,19 @@
     "query": "jaipur, India"
   },
   "Polarsteps/India/135_pushkar.md": {
-    "lat": 26.487647,
-    "lng": 74.557848,
-    "query": "pushkar, India"
+    "lat": 22.351115,
+    "lng": 78.667743,
+    "query": "India"
   },
   "Polarsteps/India/136_pushkar.md": {
-    "lat": 26.487647,
-    "lng": 74.557848,
-    "query": "pushkar, India"
+    "lat": 22.351115,
+    "lng": 78.667743,
+    "query": "India"
   },
   "Polarsteps/India/137_pushkar.md": {
-    "lat": 26.487647,
-    "lng": 74.557848,
-    "query": "pushkar, India"
+    "lat": 22.351115,
+    "lng": 78.667743,
+    "query": "India"
   },
   "Polarsteps/India/138_udaipur.md": {
     "lat": 24.578721,
@@ -135,8 +135,8 @@
     "query": "andaman, India"
   },
   "Polarsteps/India/148_delhi.md": {
-    "lat": 28.666453,
-    "lng": 77.216978,
+    "lat": 28.632803,
+    "lng": 77.219771,
     "query": "delhi, India"
   },
   "Polarsteps/Japan/153_fukuoka.md": {
@@ -390,14 +390,14 @@
     "query": "Sri Lanka"
   },
   "Polarsteps/Sri Lanka/108_ahangama.md": {
-    "lat": 5.973516,
-    "lng": 80.3623,
-    "query": "ahangama, Sri Lanka"
+    "lat": 7.555494,
+    "lng": 80.713785,
+    "query": "Sri Lanka"
   },
   "Polarsteps/Sri Lanka/109_ahangama.md": {
-    "lat": 5.973516,
-    "lng": 80.3623,
-    "query": "ahangama, Sri Lanka"
+    "lat": 7.555494,
+    "lng": 80.713785,
+    "query": "Sri Lanka"
   },
   "Polarsteps/Sri Lanka/110_weligama.md": {
     "lat": 5.97513,
@@ -979,10 +979,26 @@
     "lng": 107.965086,
     "query": "Vietnam"
   },
-  "Polarsteps/Vietnam/43_sapa.md": null,
-  "Polarsteps/Vietnam/44_sapa.md": null,
-  "Polarsteps/Vietnam/45_sapa.md": null,
-  "Polarsteps/Vietnam/46_sapa.md": null,
+  "Polarsteps/Vietnam/43_sapa.md": {
+    "lat": 22.340505,
+    "lng": 103.8457,
+    "query": "sapa, Vietnam"
+  },
+  "Polarsteps/Vietnam/44_sapa.md": {
+    "lat": 22.340505,
+    "lng": 103.8457,
+    "query": "sapa, Vietnam"
+  },
+  "Polarsteps/Vietnam/45_sapa.md": {
+    "lat": 22.340505,
+    "lng": 103.8457,
+    "query": "sapa, Vietnam"
+  },
+  "Polarsteps/Vietnam/46_sapa.md": {
+    "lat": 22.340505,
+    "lng": 103.8457,
+    "query": "sapa, Vietnam"
+  },
   "Polarsteps/Vietnam/47_hanoi.md": {
     "lat": 21.028333,
     "lng": 105.854041,
@@ -1009,14 +1025,14 @@
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/Da Nang 1.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
+    "lat": 16.068501,
+    "lng": 108.224024,
+    "query": "Da Nang, Vietnam"
   },
   "Polarsteps/Vietnam/Da Nang 2.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
+    "lat": 16.068501,
+    "lng": 108.224024,
+    "query": "Da Nang, Vietnam"
   },
   "Polarsteps/Vietnam/Ha Long Bay.md": {
     "lat": 20.908438,
