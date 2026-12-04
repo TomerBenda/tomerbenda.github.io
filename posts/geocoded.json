@@ -5,23 +5,23 @@
     "query": "tel aviv"
   },
   "Polarsteps/Hong Kong/149_hong_kong.md": {
-    "lat": 22.281833,
-    "lng": 114.158283,
+    "lat": 22.349236,
+    "lng": 114.185778,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/150_hong_kong.md": {
-    "lat": 22.281833,
-    "lng": 114.158283,
+    "lat": 22.349236,
+    "lng": 114.185778,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/151_hong_kong.md": {
-    "lat": 22.281833,
-    "lng": 114.158283,
+    "lat": 22.349236,
+    "lng": 114.185778,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/152_hong_kong.md": {
-    "lat": 22.281833,
-    "lng": 114.158283,
+    "lat": 22.349236,
+    "lng": 114.185778,
     "query": "Hong Kong"
   },
   "Polarsteps/India/126_india.md": {
@@ -70,19 +70,19 @@
     "query": "jaipur, India"
   },
   "Polarsteps/India/135_pushkar.md": {
-    "lat": 22.351115,
-    "lng": 78.667743,
-    "query": "India"
+    "lat": 26.487647,
+    "lng": 74.557848,
+    "query": "pushkar, India"
   },
   "Polarsteps/India/136_pushkar.md": {
-    "lat": 22.351115,
-    "lng": 78.667743,
-    "query": "India"
+    "lat": 26.487647,
+    "lng": 74.557848,
+    "query": "pushkar, India"
   },
   "Polarsteps/India/137_pushkar.md": {
-    "lat": 22.351115,
-    "lng": 78.667743,
-    "query": "India"
+    "lat": 26.487647,
+    "lng": 74.557848,
+    "query": "pushkar, India"
   },
   "Polarsteps/India/138_udaipur.md": {
     "lat": 24.578721,
@@ -135,8 +135,8 @@
     "query": "andaman, India"
   },
   "Polarsteps/India/148_delhi.md": {
-    "lat": 28.632803,
-    "lng": 77.219771,
+    "lat": 28.666453,
+    "lng": 77.216978,
     "query": "delhi, India"
   },
   "Polarsteps/Japan/153_fukuoka.md": {
@@ -390,14 +390,14 @@
     "query": "Sri Lanka"
   },
   "Polarsteps/Sri Lanka/108_ahangama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.973516,
+    "lng": 80.3623,
+    "query": "ahangama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/109_ahangama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.973516,
+    "lng": 80.3623,
+    "query": "ahangama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/110_weligama.md": {
     "lat": 5.97513,
