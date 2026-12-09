@@ -5,23 +5,23 @@
     "query": "tel aviv"
   },
   "Polarsteps/Hong Kong/149_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/150_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/151_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/Hong Kong/152_hong_kong.md": {
-    "lat": 22.349236,
-    "lng": 114.185778,
+    "lat": 22.281833,
+    "lng": 114.158283,
     "query": "Hong Kong"
   },
   "Polarsteps/India/126_india.md": {
@@ -135,8 +135,8 @@
     "query": "andaman, India"
   },
   "Polarsteps/India/148_delhi.md": {
-    "lat": 28.666453,
-    "lng": 77.216978,
+    "lat": 28.632803,
+    "lng": 77.219771,
     "query": "delhi, India"
   },
   "Polarsteps/Japan/153_fukuoka.md": {
@@ -964,41 +964,13 @@
     "lng": 105.891384,
     "query": "moving, Vietnam"
   },
-  "Polarsteps/Vietnam/40_loop.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
-  },
-  "Polarsteps/Vietnam/41_loop.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
-  },
-  "Polarsteps/Vietnam/42_loop.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
-  },
-  "Polarsteps/Vietnam/43_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
-  "Polarsteps/Vietnam/44_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
-  "Polarsteps/Vietnam/45_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
-  "Polarsteps/Vietnam/46_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
-  },
+  "Polarsteps/Vietnam/40_loop.md": null,
+  "Polarsteps/Vietnam/41_loop.md": null,
+  "Polarsteps/Vietnam/42_loop.md": null,
+  "Polarsteps/Vietnam/43_sapa.md": null,
+  "Polarsteps/Vietnam/44_sapa.md": null,
+  "Polarsteps/Vietnam/45_sapa.md": null,
+  "Polarsteps/Vietnam/46_sapa.md": null,
   "Polarsteps/Vietnam/47_hanoi.md": {
     "lat": 21.028333,
     "lng": 105.854041,
@@ -1009,11 +981,7 @@
     "lng": 105.854041,
     "query": "hanoi, Vietnam"
   },
-  "Polarsteps/Vietnam/49_vietdone.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
-  },
+  "Polarsteps/Vietnam/49_vietdone.md": null,
   "Polarsteps/Vietnam/8_hoi_an.md": {
     "lat": 15.88804,
     "lng": 108.336788,
@@ -1024,41 +992,13 @@
     "lng": 108.336788,
     "query": "hoi an, Vietnam"
   },
-  "Polarsteps/Vietnam/Da Nang 1.md": {
-    "lat": 16.068501,
-    "lng": 108.224024,
-    "query": "Da Nang, Vietnam"
-  },
-  "Polarsteps/Vietnam/Da Nang 2.md": {
-    "lat": 16.068501,
-    "lng": 108.224024,
-    "query": "Da Nang, Vietnam"
-  },
-  "Polarsteps/Vietnam/Ha Long Bay.md": {
-    "lat": 20.908438,
-    "lng": 107.068278,
-    "query": "Ha Long Bay, Vietnam"
-  },
-  "Polarsteps/Vietnam/Hanoi 1.md": {
-    "lat": 21.028333,
-    "lng": 105.854041,
-    "query": "Hanoi, Vietnam"
-  },
-  "Polarsteps/Vietnam/Hanoi 2.md": {
-    "lat": 21.028333,
-    "lng": 105.854041,
-    "query": "Hanoi, Vietnam"
-  },
-  "Polarsteps/Vietnam/Hanoi again.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
-  },
-  "Polarsteps/Vietnam/typhoon_escape.md": {
-    "lat": 15.926666,
-    "lng": 107.965086,
-    "query": "Vietnam"
-  },
+  "Polarsteps/Vietnam/Da Nang 1.md": null,
+  "Polarsteps/Vietnam/Da Nang 2.md": null,
+  "Polarsteps/Vietnam/Ha Long Bay.md": null,
+  "Polarsteps/Vietnam/Hanoi 1.md": null,
+  "Polarsteps/Vietnam/Hanoi 2.md": null,
+  "Polarsteps/Vietnam/Hanoi again.md": null,
+  "Polarsteps/Vietnam/typhoon_escape.md": null,
   "Polarsteps/gym_map.md": {
     "skip": true
   },
