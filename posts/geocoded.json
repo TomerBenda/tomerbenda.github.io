@@ -24,7 +24,11 @@
     "lng": 114.185778,
     "query": "Hong Kong"
   },
-  "Polarsteps/India/126_india.md": null,
+  "Polarsteps/India/126_india.md": {
+    "lat": 22.351115,
+    "lng": 78.667743,
+    "query": "India"
+  },
   "Polarsteps/India/127_rishikesh.md": {
     "lat": 30.108654,
     "lng": 78.291619,
@@ -131,8 +135,8 @@
     "query": "andaman, India"
   },
   "Polarsteps/India/148_delhi.md": {
-    "lat": 28.666453,
-    "lng": 77.216978,
+    "lat": 28.632803,
+    "lng": 77.219771,
     "query": "delhi, India"
   },
   "Polarsteps/Japan/153_fukuoka.md": {
@@ -156,14 +160,14 @@
     "query": "kumamoto, Japan"
   },
   "Polarsteps/Japan/157_beppu.md": {
-    "lat": 33.284575,
-    "lng": 131.491306,
-    "query": "beppu, Japan"
+    "lat": 36.574844,
+    "lng": 139.239418,
+    "query": "Japan"
   },
   "Polarsteps/Japan/158_usuki.md": {
-    "lat": 33.126103,
-    "lng": 131.804845,
-    "query": "usuki, Japan"
+    "lat": 36.574844,
+    "lng": 139.239418,
+    "query": "Japan"
   },
   "Polarsteps/Japan/159_kitsuki_and_nakatsu.md": {
     "lat": 36.574844,
@@ -340,14 +344,46 @@
     "lng": 135.501454,
     "query": "osaka, Japan"
   },
-  "Polarsteps/Singapore/100_singapore.md": null,
-  "Polarsteps/Singapore/101_singapore.md": null,
-  "Polarsteps/Singapore/102_singapore.md": null,
-  "Polarsteps/Singapore/103_singapore.md": null,
-  "Polarsteps/Singapore/104_singapore.md": null,
-  "Polarsteps/Singapore/105_singapore.md": null,
-  "Polarsteps/Singapore/106_singapore.md": null,
-  "Polarsteps/Singapore/99_singapore.md": null,
+  "Polarsteps/Singapore/100_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
+  "Polarsteps/Singapore/101_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
+  "Polarsteps/Singapore/102_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
+  "Polarsteps/Singapore/103_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
+  "Polarsteps/Singapore/104_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
+  "Polarsteps/Singapore/105_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
+  "Polarsteps/Singapore/106_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
+  "Polarsteps/Singapore/99_singapore.md": {
+    "lat": 1.357107,
+    "lng": 103.819499,
+    "query": "Singapore"
+  },
   "Polarsteps/Sri Lanka/107_sri_lanka.md": {
     "lat": 7.555494,
     "lng": 80.713785,
@@ -364,49 +400,49 @@
     "query": "ahangama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/110_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/111_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/112_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/113_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/114_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/115_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/116_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/117_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/118_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/119_galle.md": {
     "lat": 6.032814,
@@ -414,29 +450,29 @@
     "query": "galle, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/120_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/121_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/122_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/123_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/124_weligama.md": {
-    "lat": 7.555494,
-    "lng": 80.713785,
-    "query": "Sri Lanka"
+    "lat": 5.97513,
+    "lng": 80.429139,
+    "query": "weligama, Sri Lanka"
   },
   "Polarsteps/Sri Lanka/125_sri_lanka.md": {
     "lat": 7.555494,
@@ -469,14 +505,14 @@
     "query": "taichung, Taiwan"
   },
   "Polarsteps/Taiwan/199_sun_moon_lake.md": {
-    "lat": 23.852328,
-    "lng": 120.928607,
-    "query": "sun moon lake, Taiwan"
+    "lat": 23.973937,
+    "lng": 120.982018,
+    "query": "Taiwan"
   },
   "Polarsteps/Taiwan/200_sun_moon_lake.md": {
-    "lat": 23.852328,
-    "lng": 120.928607,
-    "query": "sun moon lake, Taiwan"
+    "lat": 23.973937,
+    "lng": 120.982018,
+    "query": "Taiwan"
   },
   "Polarsteps/Taiwan/201_tainan.md": {
     "lat": 22.991235,
@@ -514,9 +550,9 @@
     "query": "hualien, Taiwan"
   },
   "Polarsteps/Taiwan/208_yilan.md": {
-    "lat": 23.973937,
-    "lng": 120.982018,
-    "query": "Taiwan"
+    "lat": 24.751954,
+    "lng": 121.753334,
+    "query": "yilan, Taiwan"
   },
   "Polarsteps/Taiwan/209_taipei.md": {
     "lat": 25.03752,
@@ -554,134 +590,134 @@
     "query": "bangkok, Thailand"
   },
   "Polarsteps/Thailand/54_to_chiang_mai.md": {
-    "lat": 14.897192,
-    "lng": 100.83273,
-    "query": "Thailand"
+    "lat": 18.788278,
+    "lng": 98.98588,
+    "query": "chiang mai, Thailand"
   },
   "Polarsteps/Thailand/55_to_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/56_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/57_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/58_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/59_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/60_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/61_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/62_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/63_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/64_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/65_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/66_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/67_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/68_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/69_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/70_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/71_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/72_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/73_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/74_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/75_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/76_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/77_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/78_pai.md": {
-    "lat": 19.358106,
-    "lng": 98.440579,
-    "query": "pai, Thailand"
-  },
-  "Polarsteps/Thailand/79_chiang_mai.md": {
     "lat": 14.897192,
     "lng": 100.83273,
     "query": "Thailand"
+  },
+  "Polarsteps/Thailand/56_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/57_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/58_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/59_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/60_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/61_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/62_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/63_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/64_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/65_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/66_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/67_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/68_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/69_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/70_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/71_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/72_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/73_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/74_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/75_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/76_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/77_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/78_pai.md": {
+    "lat": 14.897192,
+    "lng": 100.83273,
+    "query": "Thailand"
+  },
+  "Polarsteps/Thailand/79_chiang_mai.md": {
+    "lat": 18.788278,
+    "lng": 98.98588,
+    "query": "chiang mai, Thailand"
   },
   "Polarsteps/Thailand/80_koh_tao.md": {
     "lat": 10.092182,
@@ -779,44 +815,44 @@
     "query": "koh samui, Thailand"
   },
   "Polarsteps/Vietnam/10_hoi_an.md": {
-    "lat": 15.88804,
-    "lng": 108.336788,
+    "lat": 15.879586,
+    "lng": 108.331941,
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/11_hoi_an.md": {
-    "lat": 15.88804,
-    "lng": 108.336788,
+    "lat": 15.879586,
+    "lng": 108.331941,
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/12_hoi_an.md": {
-    "lat": 15.88804,
-    "lng": 108.336788,
+    "lat": 15.879586,
+    "lng": 108.331941,
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/13_hoi_an.md": {
-    "lat": 15.88804,
-    "lng": 108.336788,
+    "lat": 15.879586,
+    "lng": 108.331941,
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/14_hoi_an.md": {
-    "lat": 15.88804,
-    "lng": 108.336788,
+    "lat": 15.879586,
+    "lng": 108.331941,
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/15_dalat.md": {
-    "lat": 11.908263,
-    "lng": 108.457209,
-    "query": "dalat, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/16_dalat.md": {
-    "lat": 11.908263,
-    "lng": 108.457209,
-    "query": "dalat, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/17_dalat.md": {
-    "lat": 11.908263,
-    "lng": 108.457209,
-    "query": "dalat, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/18_nha_trang.md": {
     "lat": 12.208499,
@@ -849,38 +885,38 @@
     "query": "saigon, Vietnam"
   },
   "Polarsteps/Vietnam/24_phu_quoc.md": {
-    "lat": 10.228786,
-    "lng": 104.014359,
+    "lat": 10.216346,
+    "lng": 103.958788,
     "query": "phu quoc, Vietnam"
   },
   "Polarsteps/Vietnam/25_phu_quoc.md": {
-    "lat": 10.228786,
-    "lng": 104.014359,
+    "lat": 10.216346,
+    "lng": 103.958788,
     "query": "phu quoc, Vietnam"
   },
   "Polarsteps/Vietnam/26_phu_quoc.md": {
-    "lat": 10.228786,
-    "lng": 104.014359,
+    "lat": 10.216346,
+    "lng": 103.958788,
     "query": "phu quoc, Vietnam"
   },
   "Polarsteps/Vietnam/27_phu_quoc.md": {
-    "lat": 10.228786,
-    "lng": 104.014359,
+    "lat": 10.216346,
+    "lng": 103.958788,
     "query": "phu quoc, Vietnam"
   },
   "Polarsteps/Vietnam/28_phu_quoc.md": {
-    "lat": 10.228786,
-    "lng": 104.014359,
+    "lat": 10.216346,
+    "lng": 103.958788,
     "query": "phu quoc, Vietnam"
   },
   "Polarsteps/Vietnam/29_phu_quoc.md": {
-    "lat": 10.228786,
-    "lng": 104.014359,
+    "lat": 10.216346,
+    "lng": 103.958788,
     "query": "phu quoc, Vietnam"
   },
   "Polarsteps/Vietnam/30_phu_quoc.md": {
-    "lat": 10.228786,
-    "lng": 104.014359,
+    "lat": 10.216346,
+    "lng": 103.958788,
     "query": "phu quoc, Vietnam"
   },
   "Polarsteps/Vietnam/31_hanoi.md": {
@@ -924,9 +960,9 @@
     "query": "mai chau, Vietnam"
   },
   "Polarsteps/Vietnam/39_moving.md": {
-    "lat": 20.220677,
-    "lng": 105.891384,
-    "query": "moving, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/40_loop.md": {
     "lat": 15.926666,
@@ -979,13 +1015,13 @@
     "query": "Vietnam"
   },
   "Polarsteps/Vietnam/8_hoi_an.md": {
-    "lat": 15.88804,
-    "lng": 108.336788,
+    "lat": 15.879586,
+    "lng": 108.331941,
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/9_hoi_an.md": {
-    "lat": 15.88804,
-    "lng": 108.336788,
+    "lat": 15.879586,
+    "lng": 108.331941,
     "query": "hoi an, Vietnam"
   },
   "Polarsteps/Vietnam/Da Nang 1.md": {
