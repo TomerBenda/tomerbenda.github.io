@@ -270,9 +270,9 @@
     "query": "himeji, Japan"
   },
   "Polarsteps/Japan/179_tottori.md": {
-    "lat": 35.355508,
-    "lng": 133.867852,
-    "query": "tottori, Japan"
+    "lat": 36.574844,
+    "lng": 139.239418,
+    "query": "Japan"
   },
   "Polarsteps/Japan/180_tottori_and_tsuyama.md": {
     "lat": 36.574844,
@@ -550,9 +550,9 @@
     "query": "hualien, Taiwan"
   },
   "Polarsteps/Taiwan/208_yilan.md": {
-    "lat": 24.751954,
-    "lng": 121.753334,
-    "query": "yilan, Taiwan"
+    "lat": 23.973937,
+    "lng": 120.982018,
+    "query": "Taiwan"
   },
   "Polarsteps/Taiwan/209_taipei.md": {
     "lat": 25.03752,
@@ -980,24 +980,24 @@
     "query": "Vietnam"
   },
   "Polarsteps/Vietnam/43_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/44_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/45_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/46_sapa.md": {
-    "lat": 22.340505,
-    "lng": 103.8457,
-    "query": "sapa, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/47_hanoi.md": {
     "lat": 21.028333,
@@ -1040,14 +1040,14 @@
     "query": "Ha Long Bay, Vietnam"
   },
   "Polarsteps/Vietnam/Hanoi 1.md": {
-    "lat": 21.028333,
-    "lng": 105.854041,
-    "query": "Hanoi, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/Hanoi 2.md": {
-    "lat": 21.028333,
-    "lng": 105.854041,
-    "query": "Hanoi, Vietnam"
+    "lat": 15.926666,
+    "lng": 107.965086,
+    "query": "Vietnam"
   },
   "Polarsteps/Vietnam/Hanoi again.md": {
     "lat": 15.926666,
